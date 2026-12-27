@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "taxonomy": "1.0.0",
+  "items": [
+    {
+      "id": "discovery:21",
+      "publisher": "MDPI",
+      "url": "https://cgspace.cgiar.org/items/8678e1a6-e56d-40ff-a319-3f3e5958d6df",
+      "license": "CC-BY-4.0",
+      "country": "country.ng",
+      "crop": "crop.sorghum",
+      "language": "language.en",
+      "state": "conflict"
+    },
+    {
+      "id": "discovery:650",
+      "publisher": "International Center for Agricultural Research in the Dry Areas",
+      "url": "https://cgspace.cgiar.org/items/8602a95f-2268-44b6-8e47-7ca16d107ace",
+      "license": "CC-BY-SA-4.0",
+      "country": "country.ke",
+      "crop": "crop.maize",
+      "language": "language.en",
+      "state": "pending"
+    },
+    {
+      "id": "discovery:652",
+      "publisher": "Public Library of Science",
+      "url": "https://cgspace.cgiar.org/items/723869f9-c0e1-4298-817c-a637fd2538f6",
+      "license": "CC0-1.0",
+      "country": "country.gh",
+      "crop": "crop.cowpea",
+      "language": "language.en",
+      "state": "pending"
+    },
+    {
+      "id": "discovery:694",
+      "publisher": "Copernicus GmbH",
+      "url": "https://cgspace.cgiar.org/items/218884fe-ca4b-4ff8-a773-719fe987f3b1",
+      "license": "CC-BY-3.0",
+      "country": "country.ng",
+      "crop": null,
+      "language": "language.en",
+      "state": "pending"
+    }
+  ]
+}

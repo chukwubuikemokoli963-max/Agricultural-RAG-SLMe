@@ -1,0 +1,164 @@
+{
+  "observed_utc": "2026-12-27",
+  "resolver_robots": {
+    "url": "https://hdl.handle.net/robots.txt",
+    "sha256": "17a217fe06c1f2c4c1fad6703f1164189bde3ac87af342bd42e75126e38d3f42"
+  },
+  "repository_robots": {
+    "url": "https://cgspace.cgiar.org/robots.txt",
+    "sha256": "97649bdf5f1297c2cce5366a218f7d303c9f6dc95eebefffb7a8144398161ace"
+  },
+  "records": [
+    {
+      "seed_id": "prototype:21",
+      "handle": "https://hdl.handle.net/10568/169953",
+      "repository": {
+        "url": "https://cgspace.cgiar.org/items/8678e1a6-e56d-40ff-a319-3f3e5958d6df",
+        "sha256": "09739dd0dab6eb29653f57bb5adf4474e3a5075eb3b587b7f20034131fca4c1b"
+      },
+      "title": "Advances in sorghum improvement for climate resilience in the global arid and semi-arid tropics: A Review",
+      "authors": [
+        "Mwamahonje, Andekelile",
+        "Mdindikasi, Zamu",
+        "Mchau, Devotha",
+        "Mwenda. Emmanuel",
+        "Sanga, Daines",
+        "Garcia Oliveira, Ana Luísa",
+        "Ojiewo, Chris O."
+      ],
+      "publisher": "MDPI",
+      "publication_date": "2024-12",
+      "repository_license": "CC-BY-4.0",
+      "doi": "10.3390/agronomy14123025",
+      "crossref": {
+        "url": "https://api.crossref.org/works/10.3390/agronomy14123025",
+        "sha256": "ff4aa1c71ed09b1abd78c08333ba505dbf42c89669769efe1178aab55c6f5564",
+        "vor_license": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "article": {
+        "url": "https://www.mdpi.com/2073-4395/14/12/3025",
+        "sha256": "4f553a88be808e7a96b1ba716edf98b450d66b83fa6ce5dd97f2bd852ade3df2"
+      },
+      "notice": "CC-BY-4.0",
+      "embedded_rights": "https://creativecommons.org/licenses/by/3.0/",
+      "terms": {
+        "url": "https://www.mdpi.com/about/termsofuse",
+        "sha256": "1267245adcb69585858db5993edaa25da44718dc6c9f75ced3e67ee4ca8bb8e6"
+      },
+      "robots": {
+        "url": "https://www.mdpi.com/robots.txt",
+        "sha256": "352eb4f5d9bda5ef5bb785b68878139d5203ddb249a8e889f1ae99ba8ed4876a"
+      }
+    },
+    {
+      "seed_id": "prototype:650",
+      "handle": "https://hdl.handle.net/10568/163102",
+      "repository": {
+        "url": "https://cgspace.cgiar.org/items/8602a95f-2268-44b6-8e47-7ca16d107ace",
+        "sha256": "772ab0ab5616432a8c3b859472bc6255d49ecce7d77248c61e6ac2ef29d14c10"
+      },
+      "title": "Fall armyworm (Spodoptera frugiperda) management using pheromone-based mass trapping data on summer maize at the PHI platform in Qob Elisa, Lebanon",
+      "authors": [
+        "Kumari, Safaa",
+        "Choueiri, Elia",
+        "Moukahel, Abdulrahman",
+        "Kemal, Seid Ahmed"
+      ],
+      "publisher": "International Center for Agricultural Research in the Dry Areas",
+      "publication_date": "2024-11-29",
+      "repository_license": "CC-BY-SA-4.0",
+      "doi": null,
+      "crossref": null,
+      "article": null,
+      "notice": null,
+      "embedded_rights": null,
+      "terms": null,
+      "robots": null
+    },
+    {
+      "seed_id": "prototype:652",
+      "handle": "https://hdl.handle.net/10568/76659",
+      "repository": {
+        "url": "https://cgspace.cgiar.org/items/723869f9-c0e1-4298-817c-a637fd2538f6",
+        "sha256": "e0538589f7e8c7841fe5b5db5c779b3ae2afe06af2e2e0b7d717c58f762eed2a"
+      },
+      "title": "Development of reference transcriptomes for the major field insect pests of cowpea: a toolbox for insect pest management approaches in West Africa",
+      "authors": [
+        "Agunbiade, T.A.",
+        "Sun, W.",
+        "Coates, B.S.",
+        "Djouaka, R.F.",
+        "Tamo, Manuele",
+        "Ba, Malick N.",
+        "Binso-Dabire, L.",
+        "Baoua, I.",
+        "Olds, B.P.",
+        "Pittendrigh, Barry Robert"
+      ],
+      "publisher": "Public Library of Science",
+      "publication_date": "2013-11",
+      "repository_license": "CC0-1.0",
+      "doi": "10.1371/journal.pone.0079929",
+      "crossref": {
+        "url": "https://api.crossref.org/works/10.1371/journal.pone.0079929",
+        "sha256": "092b03fcdaf6870079977391e63833f60d1ac968c1e5c3f5b68f2084e66f07ef",
+        "vor_license": "http://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "article": {
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0079929",
+        "sha256": "d5c9b8e8491866e04b00e6ed82d453d0a029d91a16a4c91659647d197e96e24e"
+      },
+      "notice": "CC0-1.0",
+      "embedded_rights": null,
+      "terms": {
+        "url": "https://plos.org/terms-of-use/",
+        "sha256": "9a5fcf6ef40b39ef16df690fcd78ec08c1bdcf2317241b6800f6a8b42ef7bb3f"
+      },
+      "robots": {
+        "url": "https://journals.plos.org/robots.txt",
+        "sha256": "96992b6ee83bc49f1277691fa3225f304d3ebf5bcf25982c04353b25d9fd49c0"
+      }
+    },
+    {
+      "seed_id": "prototype:694",
+      "handle": "https://hdl.handle.net/10568/74429",
+      "repository": {
+        "url": "https://cgspace.cgiar.org/items/218884fe-ca4b-4ff8-a773-719fe987f3b1",
+        "sha256": "02c28c95dc93875223910b94572e2517cdb2a70ebf42f8c0128f11d30ed7ae5f"
+      },
+      "title": "Integrated soil fertility management in sub-Saharan Africa: unravelling local adaptation",
+      "authors": [
+        "Vanlauwe, Bernard",
+        "Descheemaeker, Katrien K.",
+        "Giller, Kenneth E.",
+        "Huising, Jeroen",
+        "Merckx, Roel",
+        "Nziguheba, Generose",
+        "Zingore, Shamie"
+      ],
+      "publisher": "Copernicus GmbH",
+      "publication_date": "2015",
+      "repository_license": "CC-BY-3.0",
+      "doi": "10.5194/soil-1-491-2015",
+      "crossref": {
+        "url": "https://api.crossref.org/works/10.5194/soil-1-491-2015",
+        "sha256": "9295bac323807a4a52b4b83f4059fcf099e955d5fa655bd7e46a685d022e54dd",
+        "vor_license": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      "article": {
+        "url": "https://soil.copernicus.org/articles/1/491/2015/",
+        "sha256": "6142a2e75689aace8a673b5238018567d26831560e4bb2042313a9112f54ebd2"
+      },
+      "notice": "CC-BY-3.0",
+      "embedded_rights": null,
+      "terms": {
+        "url": "https://www.soil-journal.net/policies/general_terms.html",
+        "sha256": "8c0b819f2ea058681c0fa13412b67924f50af8f4ce60c62060ec4247ffb999f2"
+      },
+      "robots": {
+        "url": "https://soil.copernicus.org/robots.txt",
+        "sha256": "d9066d29c1dfed62e1bbde2c102079a5ccc0c1e9f669644fd89fd652cdc156bb"
+      }
+    }
+  ]
+}
