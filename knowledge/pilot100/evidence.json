@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-27",
+  "notices": {
+    "10.1371/journal.pone.0300427": {
+      "notice": "http://creativecommons.org/licenses/by/4.0/",
+      "robots_sha256": "96992b6ee83bc49f1277691fa3225f304d3ebf5bcf25982c04353b25d9fd49c0",
+      "sha256": "8de20e34fe8672ee8bec56d98b756b0650dedc4639aa5c473b05c41da0ac93ab",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0300427"
+    },
+    "10.1371/journal.pone.0304004": {
+      "notice": "http://creativecommons.org/licenses/by/4.0/",
+      "robots_sha256": "96992b6ee83bc49f1277691fa3225f304d3ebf5bcf25982c04353b25d9fd49c0",
+      "sha256": "ffba236310da23c6b4077671e7caffebf3de8a0d8719e926be9dd30c45b6a799",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0304004"
+    },
+    "10.3389/fpls.2023.1051840": {
+      "notice": "http://creativecommons.org/licenses/by/4.0/",
+      "robots_sha256": "65821a4794de1eed81dd505e9cd356d9a4000377c53fe79a608b7f5146efdf5d",
+      "sha256": "d378878e590265c4e864b40d40340a108e6b44a21fa7e928c0af36a84445f169",
+      "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2023.1051840/full"
+    }
+  },
+  "requests": {
+    "cr0": {
+      "sha256": "0cf643a0e77c99b9c6342a41d923e3a85c8a2d6a79040703c1ac865da5d9426e",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.dib.2024.110899%2Cdoi%3A10.1016%2Fj.gfs.2023.100713%2Cdoi%3A10.1016%2Fj.heliyon.2023.e14563%2Cdoi%3A10.1016%2Fj.heliyon.2023.e23155%2Cdoi%3A10.1016%2Fj.heliyon.2024.e38097%2Cdoi%3A10.1016%2Fj.jafr.2023.100817%2Cdoi%3A10.1016%2Fj.jafr.2025.102032%2Cdoi%3A10.1038%2Fs41598-024-53916-1%2Cdoi%3A10.1038%2Fs41598-024-58740-1%2Cdoi%3A10.1155%2Fcrnm%2F8809567%2Cdoi%3A10.1155%2Fijfo%2F9993093%2Cdoi%3A10.1371%2Fjournal.pone.0300427%2Cdoi%3A10.1371%2Fjournal.pone.0304656%2Cdoi%3A10.1371%2Fjournal.pone.0313786%2Cdoi%3A10.3389%2Ffpls.2023.1051840%2Cdoi%3A10.3389%2Ffsoc.2023.1232626%2Cdoi%3A10.3389%2Ffsoc.2024.1224504%2Cdoi%3A10.3389%2Ffsoc.2024.1258723%2Cdoi%3A10.3390%2Finsects15110906%2Cdoi%3A10.3390%2Fjof7080635&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr100": {
+      "sha256": "d8630470cf1f7341b4d7a7461b75b016978d8fd603b42dd47c81f3b3dd469111",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Ffsn3.4575%2Cdoi%3A10.1002%2Fpei3.10090%2Cdoi%3A10.1007%2Fs12550-024-00556-z%2Cdoi%3A10.1016%2Fj.heliyon.2024.e37065%2Cdoi%3A10.1016%2Fj.heliyon.2024.e39606%2Cdoi%3A10.1016%2Fj.heliyon.2024.e40325%2Cdoi%3A10.1038%2Fs41598-023-48749-3%2Cdoi%3A10.1038%2Fs43016-023-00751-8%2Cdoi%3A10.1093%2Fjee%2Ftoae217%2Cdoi%3A10.1155%2Fijfo%2F5137953%2Cdoi%3A10.1155%2Fsci5%2F6345142%2Cdoi%3A10.1371%2Fjournal.pone.0313385%2Cdoi%3A10.1371%2Fjournal.pone.0314464%2Cdoi%3A10.1371%2Fjournal.pone.0316016%2Cdoi%3A10.1371%2Fjournal.pone.0320198%2Cdoi%3A10.3389%2Ffpls.2024.1458179%2Cdoi%3A10.3389%2Ffrai.2024.1384709%2Cdoi%3A10.3390%2Finsects15120995%2Cdoi%3A10.3390%2Ftoxins17080419%2Cdoi%3A10.4314%2Fahs.v24i3.15&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr120": {
+      "sha256": "f0486a84c3194dd637aec0216fc170f9c49dbcc6597c800b46112cd6b3b504d8",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1016%2Fj.heliyon.2024.e41551%2Cdoi%3A10.1038%2Fs41598-024-55169-4%2Cdoi%3A10.1080%2F15592324.2024.2365574%2Cdoi%3A10.1155%2F2024%2F7746750%2Cdoi%3A10.1155%2Fijfo%2F6592430%2Cdoi%3A10.1186%2Fs12866-024-03317-1%2Cdoi%3A10.1186%2Fs12889-024-18204-7%2Cdoi%3A10.1371%2Fjournal.pone.0294716%2Cdoi%3A10.1371%2Fjournal.pone.0302115%2Cdoi%3A10.1371%2Fjournal.pone.0305762%2Cdoi%3A10.1371%2Fjournal.pone.0314580%2Cdoi%3A10.3389%2Ffinsc.2024.1345139%2Cdoi%3A10.3389%2Ffnut.2024.1467632%2Cdoi%3A10.3389%2Ffpls.2024.1406550%2Cdoi%3A10.3389%2Ffpls.2024.1416538%2Cdoi%3A10.3389%2Ffsoc.2023.1260407%2Cdoi%3A10.3390%2Finsects13100920%2Cdoi%3A10.3390%2Finsects15050301%2Cdoi%3A10.3390%2Fmicroorganisms13040876%2Cdoi%3A10.4314%2Fahs.v24i3.13&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr140": {
+      "sha256": "8507d370d3becab38e4c541c4af0583d9dd7c790cccb219083e5ff1a1ece2815",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2Fs00267-024-01978-2%2Cdoi%3A10.1007%2Fs12550-024-00536-3%2Cdoi%3A10.1007%2Fs13593-023-00869-w%2Cdoi%3A10.1016%2Fj.biocontrol.2020.104351%2Cdoi%3A10.1016%2Fj.dib.2023.109108%2Cdoi%3A10.1016%2Fj.dib.2024.110359%2Cdoi%3A10.1016%2Fj.heliyon.2023.e19797%2Cdoi%3A10.1016%2Fj.heliyon.2024.e41280%2Cdoi%3A10.1017%2Fs0007114524001430%2Cdoi%3A10.1038%2Fs41598-023-42219-6%2Cdoi%3A10.1038%2Fs41598-024-62623-w%2Cdoi%3A10.1038%2Fs41598-024-62884-5%2Cdoi%3A10.1093%2Ffemsec%2Ffiac043%2Cdoi%3A10.1371%2Fjournal.pone.0295833%2Cdoi%3A10.1371%2Fjournal.pone.0298009%2Cdoi%3A10.1371%2Fjournal.pone.0304004%2Cdoi%3A10.1371%2Fjournal.pone.0319958%2Cdoi%3A10.3390%2Ffoods10020216%2Cdoi%3A10.3390%2Fjof9010100%2Cdoi%3A10.7717%2Fpeerj.15685&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr160": {
+      "sha256": "2c6ea0ba9e1732a318519869b219188f776d3326dfb7a5f049e12c11db4c42f9",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2Fs12550-023-00482-6%2Cdoi%3A10.1016%2Fj.ecolind.2021.107863%2Cdoi%3A10.1016%2Fj.heliyon.2023.e13702%2Cdoi%3A10.1016%2Fj.heliyon.2024.e36367%2Cdoi%3A10.1016%2Fj.jspr.2023.102107%2Cdoi%3A10.1038%2Fs41598-023-39795-y%2Cdoi%3A10.1038%2Fs41598-023-41826-7%2Cdoi%3A10.1038%2Fs41598-023-43286-5%2Cdoi%3A10.1038%2Fs41598-023-49198-8%2Cdoi%3A10.1155%2F2022%2F9997348%2Cdoi%3A10.1186%2Fs12870-022-03770-y%2Cdoi%3A10.1186%2Fs12936-023-04762-5%2Cdoi%3A10.1186%2Fs40100-021-00206-3%2Cdoi%3A10.12688%2Ff1000research.156145.2%2Cdoi%3A10.1371%2Fjournal.pone.0260877%2Cdoi%3A10.1371%2Fjournal.pone.0286480%2Cdoi%3A10.1371%2Fjournal.pone.0290073%2Cdoi%3A10.1371%2Fjournal.pone.0290759%2Cdoi%3A10.3389%2Ffpls.2022.950992%2Cdoi%3A10.3390%2Ftoxins14070473&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr180": {
+      "sha256": "c5023cf05dd5e3c7f3a4f788e705e17bebd711292f37ab0adcf0b7e066c2d1bd",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Ffes3.313%2Cdoi%3A10.1002%2Ffsn3.1714%2Cdoi%3A10.1002%2Ffsn3.3418%2Cdoi%3A10.1016%2Fj.fcr.2023.108924%2Cdoi%3A10.1016%2Fj.heliyon.2022.e10420%2Cdoi%3A10.1057%2Fs41287-022-00543-z%2Cdoi%3A10.3390%2Finsects12100875&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr20": {
+      "sha256": "e7cb0d4651ab08c70c928289a293c89cbe53385d8dd1b007cdcada73d4cc1b4f",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2Fs00572-021-01058-x%2Cdoi%3A10.1016%2Fj.cropro.2021.105810%2Cdoi%3A10.1016%2Fj.eja.2022.126683%2Cdoi%3A10.1016%2Fj.foodpol.2023.102546%2Cdoi%3A10.1016%2Fj.heliyon.2022.e11587%2Cdoi%3A10.1016%2Fj.heliyon.2022.e12409%2Cdoi%3A10.1016%2Fj.heliyon.2023.e22724%2Cdoi%3A10.1016%2Fj.heliyon.2024.e28749%2Cdoi%3A10.1017%2Fs0007114521000039%2Cdoi%3A10.1038%2Fs41598-022-10505-4%2Cdoi%3A10.1128%2Fmra.00247-24%2Cdoi%3A10.1128%2Fmra.00696-23%2Cdoi%3A10.1128%2Fmra.00806-24%2Cdoi%3A10.1186%2Fs12870-023-04385-7%2Cdoi%3A10.1371%2Fjournal.pone.0270601%2Cdoi%3A10.3389%2Ffpls.2021.720532%2Cdoi%3A10.3389%2Ffpls.2023.1120826%2Cdoi%3A10.3390%2Fplants11030380%2Cdoi%3A10.3390%2Fplants12193477%2Cdoi%3A10.3390%2Ftoxics10080454&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr40": {
+      "sha256": "f2a198e6c9e2d299d6b6fafdf9891954e78bb8f1b7bcc408e9b2eddc6950a645",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Ffes3.211%2Cdoi%3A10.1002%2Ffes3.385%2Cdoi%3A10.1016%2Fj.cpb.2020.100156%2Cdoi%3A10.1016%2Fj.dib.2021.107282%2Cdoi%3A10.1016%2Fj.dib.2021.107582%2Cdoi%3A10.1016%2Fj.fcr.2020.107826%2Cdoi%3A10.1016%2Fj.heliyon.2020.e05207%2Cdoi%3A10.1016%2Fj.worlddev.2019.05.027%2Cdoi%3A10.1038%2Fs41598-021-88277-6%2Cdoi%3A10.1038%2Fs41598-021-95172-7%2Cdoi%3A10.1093%2Fajcn%2Fnqaa290%2Cdoi%3A10.1111%2Faab.12647%2Cdoi%3A10.1111%2Fijfs.14790%2Cdoi%3A10.1111%2Fijfs.14875%2Cdoi%3A10.1186%2Fs12936-020-03486-0%2Cdoi%3A10.1371%2Fjournal.pone.0232616%2Cdoi%3A10.1534%2Fg3.118.200551%2Cdoi%3A10.3389%2Ffpls.2020.572200%2Cdoi%3A10.5696%2F2156-9614-10.28.201203%2Cdoi%3A10.7717%2Fpeerj.10968&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr60": {
+      "sha256": "5ad074f3bb39affaa4cfa6b12c61cfae08c179a9336df157d362809f00a83869",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1007%2Fs12231-018-9421-7%2Cdoi%3A10.1007%2Fs13199-017-0507-2%2Cdoi%3A10.1016%2Fj.dib.2018.03.076%2Cdoi%3A10.1016%2Fj.dib.2018.05.016%2Cdoi%3A10.1016%2Fj.fcr.2019.107585%2Cdoi%3A10.1016%2Fj.foodpol.2016.09.011%2Cdoi%3A10.1016%2Fj.heliyon.2019.e01855%2Cdoi%3A10.1016%2Fj.pmpp.2018.11.007%2Cdoi%3A10.1038%2Fs41598-020-58280-4%2Cdoi%3A10.1128%2Fgenomea.00428-18%2Cdoi%3A10.1371%2Fjournal.pone.0129436%2Cdoi%3A10.1371%2Fjournal.pone.0179427%2Cdoi%3A10.1371%2Fjournal.pone.0245426%2Cdoi%3A10.3389%2Ffnut.2017.00033%2Cdoi%3A10.3389%2Ffpls.2017.01118%2Cdoi%3A10.3390%2Fchildren4070058%2Cdoi%3A10.3390%2Fijerph15050849%2Cdoi%3A10.3390%2Ftoxins9070207%2Cdoi%3A10.3920%2Fwmj2018.2345%2Cdoi%3A10.5696%2F2156-9614-9.23.190908&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "cr80": {
+      "sha256": "0a636e67a533366fa2eb38b7da77aa938f3cb6ab4b24e9bb7cb0473c3ccfef5d",
+      "url": "https://api.crossref.org/works?filter=doi%3A10.1002%2Ffsn3.70715%2Cdoi%3A10.1002%2Fgch2.201700090%2Cdoi%3A10.1002%2Fgch2.202500045%2Cdoi%3A10.1007%2Fs10681-025-03467-x%2Cdoi%3A10.1007%2Fs44187-025-00311-y%2Cdoi%3A10.1007%2Fs44279-025-00413-2%2Cdoi%3A10.1016%2Fj.heliyon.2024.e34829%2Cdoi%3A10.1155%2Fijm%2F7442350%2Cdoi%3A10.1186%2Fs40064-015-1026-3%2Cdoi%3A10.1371%2Fjournal.pone.0315985%2Cdoi%3A10.1371%2Fjournal.pone.0316014%2Cdoi%3A10.1371%2Fjournal.pone.0318057%2Cdoi%3A10.1371%2Fjournal.pone.0336105%2Cdoi%3A10.1371%2Fjournal.pone.0336687%2Cdoi%3A10.1371%2Fjournal.pone.0336785%2Cdoi%3A10.3389%2Ffmicb.2024.1458450%2Cdoi%3A10.3389%2Ffpls.2024.1461631%2Cdoi%3A10.3389%2Ffpls.2025.1548591%2Cdoi%3A10.3389%2Ffsoc.2024.1254292%2Cdoi%3A10.3390%2Fv16091469&select=DOI%2Ctitle%2Clicense%2Cpublisher%2Cpublished%2Ctype%2Cupdate-to&rows=20"
+    },
+    "ng": {
+      "hits": 144,
+      "returned": 144,
+      "sha256": "eec45e595351630bcc40322aafae8b02df1dc3d8ba77e44ee34212320b441426",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%28Nigeria+OR+Nigerian%29+AND+TITLE%3A%28cassava+OR+maize+OR+cowpea+OR+sorghum+OR+groundnut+OR+yam+OR+rice+OR+millet+OR+soybean+OR+tomato+OR+cocoa%29+AND+LICENSE%3A%22cc+by%22+AND+HAS_DOI%3AY+AND+PUB_YEAR%3A%5B2015+TO+2025%5D&format=json&pageSize=180&resultType=core"
+    },
+    "region": {
+      "hits": 474,
+      "returned": 180,
+      "sha256": "7f9a3bf24315499ffbc74920f63296a469ad338a1a24fb4362c4901c5cdac3c1",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE%3A%28Ghana+OR+Kenya+OR+Uganda+OR+Tanzania+OR+Ethiopia+OR+Malawi%29+AND+TITLE%3A%28cassava+OR+maize+OR+cowpea+OR+sorghum+OR+groundnut+OR+yam+OR+rice+OR+millet+OR+soybean+OR+tomato+OR+cocoa%29+AND+LICENSE%3A%22cc+by%22+AND+HAS_DOI%3AY+AND+PUB_YEAR%3A%5B2015+TO+2025%5D&format=json&pageSize=180&resultType=core"
+    }
+  }
+}
