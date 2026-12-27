@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "id", "sha256", "title", "publisher", "origin", "url", "license", "language", "country", "zone", "crop", "review", "edges"],
+  "properties": {
+    "version": {"const": "1.0.0"},
+    "id": {"$ref": "#/$defs/text"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$", "maxLength": 64},
+    "title": {"$ref": "#/$defs/text"},
+    "publisher": {"$ref": "#/$defs/text"},
+    "origin": {"enum": ["synthetic", "llm_grounded", "external"]},
+    "url": {"type": ["string", "null"], "format": "uri", "pattern": "^https?://[^/ ]+"},
+    "license": {"$ref": "#/$defs/text"},
+    "retrieved": {"type": "string", "format": "date-time"},
+    "language": {"type": "string"},
+    "country": {"type": "string"},
+    "zone": {"type": ["string", "null"]},
+    "crop": {"type": ["string", "null"]},
+    "review": {"const": "pending"},
+    "edges": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/edge"}}
+  },
+  "if": {"properties": {"origin": {"const": "external"}}},
+  "then": {"required": ["retrieved"], "properties": {"url": {"type": "string"}}},
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relation", "target", "start", "end"],
+      "properties": {
+        "relation": {"enum": ["has_symptom", "has_pest", "has_disease", "faces", "has_intervention"]},
+        "target": {"type": "string"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}
