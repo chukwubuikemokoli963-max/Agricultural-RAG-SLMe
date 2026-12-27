@@ -1,0 +1,321 @@
+{
+  "version": "1.0.0",
+  "terms": {
+    "country.ng": {
+      "en": [
+        "Nigeria"
+      ]
+    },
+    "country.gh": {
+      "en": [
+        "Ghana"
+      ]
+    },
+    "country.tz": {
+      "en": [
+        "Tanzania"
+      ]
+    },
+    "country.ke": {
+      "en": [
+        "Kenya"
+      ]
+    },
+    "country.ml": {
+      "en": [
+        "Mali"
+      ]
+    },
+    "country.ug": {
+      "en": [
+        "Uganda"
+      ]
+    },
+    "country.et": {
+      "en": [
+        "Ethiopia"
+      ]
+    },
+    "country.sn": {
+      "en": [
+        "Senegal"
+      ]
+    },
+    "country.zm": {
+      "en": [
+        "Zambia"
+      ]
+    },
+    "country.cd": {
+      "en": [
+        "DR Congo"
+      ]
+    },
+    "country.eg": {
+      "en": [
+        "Egypt"
+      ]
+    },
+    "country.ci": {
+      "en": [
+        "Côte d'Ivoire"
+      ]
+    },
+    "country.mg": {
+      "en": [
+        "Madagascar"
+      ]
+    },
+    "country.sd": {
+      "en": [
+        "Sudan"
+      ]
+    },
+    "country.cm": {
+      "en": [
+        "Cameroon"
+      ]
+    },
+    "country.bf": {
+      "en": [
+        "Burkina Faso"
+      ]
+    },
+    "country.mw": {
+      "en": [
+        "Malawi"
+      ]
+    },
+    "country.ne": {
+      "en": [
+        "Niger"
+      ]
+    },
+    "country.rw": {
+      "en": [
+        "Rwanda"
+      ]
+    },
+    "country.bj": {
+      "en": [
+        "Benin"
+      ]
+    },
+    "country.tg": {
+      "en": [
+        "Togo"
+      ]
+    },
+    "crop.banana": {
+      "en": [
+        "banana"
+      ]
+    },
+    "crop.barley": {
+      "en": [
+        "barley"
+      ]
+    },
+    "crop.cabbage": {
+      "en": [
+        "cabbage"
+      ]
+    },
+    "crop.cassava": {
+      "en": [
+        "cassava"
+      ],
+      "pcm": [
+        "casava",
+        "kasava",
+        "cassava"
+      ]
+    },
+    "crop.cocoa": {
+      "en": [
+        "cocoa"
+      ]
+    },
+    "crop.common_bean": {
+      "en": [
+        "common bean",
+        "beans"
+      ]
+    },
+    "crop.cowpea": {
+      "en": [
+        "cowpea",
+        "beans"
+      ]
+    },
+    "crop.groundnut": {
+      "en": [
+        "groundnut"
+      ]
+    },
+    "crop.maize": {
+      "en": [
+        "maize",
+        "corn"
+      ],
+      "pcm": [
+        "corn",
+        "maize"
+      ]
+    },
+    "crop.millet": {
+      "en": [
+        "millet"
+      ]
+    },
+    "crop.onion": {
+      "en": [
+        "onion"
+      ]
+    },
+    "crop.pearl_millet": {
+      "en": [
+        "pearl millet"
+      ]
+    },
+    "crop.pepper": {
+      "en": [
+        "pepper"
+      ]
+    },
+    "crop.plantain": {
+      "en": [
+        "plantain"
+      ]
+    },
+    "crop.potato": {
+      "en": [
+        "potato"
+      ]
+    },
+    "crop.rice": {
+      "en": [
+        "rice"
+      ]
+    },
+    "crop.sorghum": {
+      "en": [
+        "sorghum"
+      ]
+    },
+    "crop.soybean": {
+      "en": [
+        "soybean"
+      ]
+    },
+    "crop.tomato": {
+      "en": [
+        "tomato"
+      ]
+    },
+    "crop.wheat": {
+      "en": [
+        "wheat"
+      ]
+    },
+    "crop.yam": {
+      "en": [
+        "yam"
+      ]
+    },
+    "language.en": {
+      "en": [
+        "English"
+      ]
+    },
+    "language.pcm": {
+      "en": [
+        "Nigerian Pidgin"
+      ],
+      "pcm": [
+        "Pidgin"
+      ]
+    },
+    "problem.drought": {
+      "en": [
+        "drought",
+        "water shortage"
+      ],
+      "pcm": [
+        "rain no dey fall"
+      ]
+    },
+    "problem.flood": {
+      "en": [
+        "flooding"
+      ],
+      "pcm": [
+        "water don cover farm"
+      ]
+    },
+    "symptom.yellowing": {
+      "en": [
+        "yellow leaves",
+        "yellowing"
+      ],
+      "pcm": [
+        "leave don shine yellow"
+      ]
+    },
+    "symptom.wilting": {
+      "en": [
+        "wilting"
+      ]
+    },
+    "pest.fall_armyworm": {
+      "en": [
+        "fall armyworm"
+      ]
+    },
+    "pest.aphid": {
+      "en": [
+        "aphid"
+      ]
+    },
+    "disease.cassava_mosaic": {
+      "en": [
+        "cassava mosaic disease"
+      ]
+    },
+    "disease.rice_blight": {
+      "en": [
+        "bacterial leaf blight of rice"
+      ]
+    },
+    "intervention.mulching": {
+      "en": [
+        "mulching"
+      ]
+    },
+    "intervention.rotation": {
+      "en": [
+        "crop rotation"
+      ]
+    },
+    "zone.humid_forest": {
+      "en": [
+        "humid forest"
+      ]
+    },
+    "zone.guinea_savanna": {
+      "en": [
+        "guinea savanna"
+      ]
+    },
+    "zone.sudan_savanna": {
+      "en": [
+        "sudan savanna"
+      ]
+    },
+    "zone.sahel": {
+      "en": [
+        "sahel"
+      ]
+    }
+  }
+}
