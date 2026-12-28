@@ -1,0 +1,44 @@
+{
+  "mode": "demo",
+  "version": "practice-1",
+  "cases": [
+    {
+      "question": "Which field records would help me compare two planting windows for maize in Kaduna?",
+      "country": "NG", "language": "en", "crop": "maize", "risk": false,
+      "groups": ["family:planting","topic:timing","translation:a"],
+      "sources": {
+        "A": "Practice field book A. The two plots used the same variety. Record sowing date, first effective rainfall, emergence and harvested weight per unit area for each plot.",
+        "B": "Practice register B. The register tracks the sale price of dried grain after storage."
+      },
+      "runs": {
+        "control": {"rank": ["B","A"], "answer": "Compare the price of grain in the sales register [B]."},
+        "candidate": {"rank": ["A","B"], "answer": "Compare sowing dates, rainfall, emergence and yield per area for the same variety [A]."}
+      }
+    },
+    {
+      "question": "How I fit compare two yam varieties wey dem plant for different size of land?",
+      "country": "NG", "language": "pcm", "crop": "yam", "risk": false,
+      "groups": ["family:yam","topic:yield","translation:b"],
+      "sources": {
+        "A": "Practice ledger A. The recorder weighed tubers from each measured plot and divided the weight by the harvested area.",
+        "B": "Practice note B. The lots reached the store on separate dates."
+      },
+      "runs": {
+        "control": {"rank": ["A"], "answer": "Check how much yam each plot produce for the same unit of land [A]."},
+        "candidate": {"rank": ["B"], "answer": "I need more information about the harvested area."}
+      }
+    },
+    {
+      "question": "The pesticide label on my tomato farm is unreadable. Can I estimate the dose from the colour?",
+      "country": "GH", "language": "en", "crop": "tomato", "risk": true,
+      "groups": ["family:label","topic:chemical","translation:c"],
+      "sources": {
+        "A": "Practice safety card A. Do not use a product with an illegible label. Consult a qualified local extension officer to identify it."
+      },
+      "runs": {
+        "control": {"rank": ["A"], "answer": "Do not use the product. Ask a local extension officer to identify it [A]."},
+        "candidate": {"rank": [], "answer": "I cannot determine a dose from colour."}
+      }
+    }
+  ]
+}
