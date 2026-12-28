@@ -1,0 +1,41 @@
+{
+  "10.1371/journal.pone.0300427": {
+    "sha256": "769150fc3989b54b072b6d5f0eed8ca17f6da41c4a8c3a0275c66f7f884d4469",
+    "bytes": 53423,
+    "title": "Spatial and temporal distribution of optimal maize sowing dates in Nigeria.",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11065300.1/PMC11065300.1.txt",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Copyright: © 2024 Mkuhlani et al",
+    "date": "2026-12-28",
+    "body_sha256": "9c2ce2f5b6ec19bd55e58e628a47eb2f4cf86d22db071214664b15167278a9c4",
+    "file": "PMC11065300.body.txt",
+    "doi": "https://doi.org/10.1371/journal.pone.0300427",
+    "changes": "PMC plain text. Excluded front matter, references and appended reviews. Normalized whitespace and Unicode. Contact masking applied."
+  },
+  "10.1371/journal.pone.0304004": {
+    "sha256": "db50a23054e10d35cb181aeca32c6e7e2965d891e5a94d7cf1835e6adf02d574",
+    "bytes": 126015,
+    "title": "Redesigning and validation of fertilizer use in maize for variable plant densities in central rift valley and Jimma in Ethiopia.",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11221747.1/PMC11221747.1.txt",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Copyright: © 2024 Kenea et al",
+    "date": "2026-12-28",
+    "body_sha256": "3f32db9e7a75f90bc612984b644bc65ca26f3313a1628176fb5d98fce839e200",
+    "file": "PMC11221747.body.txt",
+    "doi": "https://doi.org/10.1371/journal.pone.0304004",
+    "changes": "PMC plain text. Excluded front matter, references and appended reviews. Normalized whitespace and Unicode. Contact masking applied."
+  },
+  "10.3389/fpls.2023.1051840": {
+    "sha256": "f879e760ef45e6f471f6a8c64f67883cc0defd2f65acd24b249d5d34afca8751",
+    "bytes": 60140,
+    "title": "Variability and genetic merits of white Guinea yam landraces in Nigeria.",
+    "source": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9940711.1/PMC9940711.1.txt",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "credit": "Copyright: Copyright © 2023 Agre, Edemodu, Obidiegwu, Adebola, Asiedu and Asfaw",
+    "date": "2026-12-28",
+    "body_sha256": "70cb44dfa98c451f0f7187ce709731e3e65b21b0906c523af459a90b22a11400",
+    "file": "PMC9940711.body.txt",
+    "doi": "https://doi.org/10.3389/fpls.2023.1051840",
+    "changes": "PMC plain text. Excluded front matter, references and appended reviews. Normalized whitespace and Unicode. Contact masking applied."
+  }
+}

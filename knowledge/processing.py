@@ -20,6 +20,29 @@ from .registry import plan, required_text, fields
 EXTRACTOR = "1.0.0"
 
 
+def pmc_body(body, doi):
+    """Isolate article prose in the supported PMC cloud plain-text layout."""
+    text = body.decode("utf8")
+    header, mark, content = text.partition("\x9f" + "=" * 30 + "\x9f")
+    if (
+        not mark
+        or "DOI: " + doi not in header.splitlines()
+        or not any(
+            line.startswith("License:") and "Creative Commons Attribution" in line
+            for line in header.splitlines()
+        )
+        or re.search(
+            r"(?i)non[ -]?commercial|no[ -]?derivatives|CC[ -]BY[ -](?:NC|ND|SA)",
+            header,
+        )
+    ):
+        raise ValueError("Unexpected PMC identity, format or license")
+    content = re.split(
+        r"(?im)^(?:references\s*$|DOI: |JOURNAL INFORMATION$)", content, maxsplit=1
+    )[0]
+    return re.sub(r"\S+@\S+", "[contact removed]", content).encode()
+
+
 def extract(body):
     if not 0 < len(body) <= MAX_BYTES:
         raise ValueError("invalid size")
@@ -87,7 +110,10 @@ def inspect(path, registry, *, today=None):
             if not payload or sha256(payload[0]).hexdigest() != raw:
                 raise ValueError(f"Invalid payload for {key}")
             try:
-                pages = extract(payload[0])
+                body = payload[0]
+                if key.startswith("pmc:"):
+                    body = pmc_body(body, key[4:])
+                pages = extract(body)
             except (ValueError, PyPdfError) as error:
                 holds[key] = [str(error)]
                 continue
@@ -96,7 +122,7 @@ def inspect(path, registry, *, today=None):
                 id=key,
                 raw=raw,
                 pages=pages,
-                extractor=EXTRACTOR,
+                extractor="pmc-1.0.0" if key.startswith("pmc:") else EXTRACTOR,
                 taxonomy=VERSION,
                 registry=revision,
                 checked_at=datetime.fromtimestamp(at, timezone.utc).isoformat(),
