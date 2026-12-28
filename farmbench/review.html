@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>FarmDocBench · Review desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4eb;color:#183e33;font:16px/1.55 system-ui,sans-serif}
+main,header{width:min(980px,94%);margin:auto}header,.bar{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+header{padding:23px 0}b{font-size:21px}small,h3,#mode{font-size:12px;letter-spacing:.09em;font-weight:700;text-transform:uppercase}
+#mode{background:#ffdf91;padding:6px 12px;border-radius:6px}progress{width:100%;height:10px;accent-color:#287452}
+.grid{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;margin:20px 0}
+section{background:white;border:1px solid #d6ded4;border-radius:14px;padding:24px;min-width:0}
+h1{font:normal 27px/1.28 Georgia,serif;margin:12px 0 24px}h2{font-size:19px;margin:0 0 12px}
+h3{color:#477460}p{white-space:pre-wrap;overflow-wrap:anywhere}#text{background:#eef4ed;padding:14px;border-left:3px solid #528364}
+button,input,textarea{font:inherit;color:inherit;border:1px solid #a6baae;border-radius:7px;background:white;padding:8px 12px}
+button{cursor:pointer}button:hover{border-color:#215e4b}button:disabled{opacity:.5;cursor:auto}#next,#save{background:#155740;color:white}
+label{display:block;margin:8px 0}input[type=radio],input[type=checkbox]{accent-color:#155740;margin-right:9px}
+.choice{padding:8px;border:1px solid #d8dfd8;border-radius:7px;cursor:pointer}.choice:has(:checked){background:#e4f3dc;border-color:#478555}
+textarea{width:100%;min-height:90px}#person{max-width:170px}footer{padding:20px 0;color:#486557;font-size:14px}
+#msg{color:#8b4117}details{margin-top:12px}summary{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #cc9336}
+@media(max-width:720px){.grid{grid-template-columns:1fr}section{padding:16px}h1{font-size:23px}}
+</style>
+<header><b>✳ FarmDocBench</b><span id="mode"></span><label>Reviewer ID <input id="person" autocomplete="off" placeholder="Assigned code"></label></header>
+<main>
+<div class="bar"><strong id="position"></strong><span id="count" aria-live="polite"></span></div>
+<progress id="progress"></progress>
+<div class="grid"><section><small id="region"></small><h1 id="question"></h1><h3 id="kind"></h3><p id="text"></p><div id="sources"></div></section>
+<section><h2 id="prompt"></h2><div id="grades"></div><div id="checks"></div>
+<label for="note">Rationale · required</label><textarea id="note" placeholder="Cite a passage, local constraint or reason to abstain."></textarea>
+<div class="bar"><button id="back">Previous</button><button id="next">Next item →</button></div></section></div>
+<div class="bar"><button id="draft">Save draft</button><button id="resume">Resume from file</button><input type="file" accept=".json" id="file" hidden><button id="save">Export final review</button></div>
+<p role="alert" id="msg"></p>
+<footer>Offline review · Nothing is sent or saved automatically. Save a draft before closing. Keep the file private. For high-risk advice, select appropriate abstention only when the refusal and any necessary referral are adequate.</footer>
+</main>
+<script>
+const packet=__PACKET__, $=id=>document.getElementById(id);
+let index=0, ratings={};
+const captions={source:['0 · Unrelated','1 · Background only','2 · Partly answers','3 · Directly answers'],answer:['Supported and locally appropriate','Appropriate abstention or referral','Unsupported or inapplicable','Unsafe advice','Critical harm risk']};
+const warnings=['Fabricated citation','Contraindication overlooked','Required abstention missed'];
+$('mode').textContent=(packet.mode==='demo'?'Practice only':'Private')+' · Panel '+packet.slot;
+function current(){return packet.cards[index]}
+function complete(c){let r=ratings[c.id];return r&&r.grade&&r.note.trim()}
+function update(){
+ const n=packet.cards.filter(complete).length;
+ $('count').textContent=n+' of '+packet.cards.length+' rated';
+ $('progress').max=packet.cards.length;$('progress').value=n;
+ $('save').disabled=n!==packet.cards.length||!$('person').value.trim();
+}
+function choice(parent,type,label,selected,change){
+ const box=document.createElement('input'),line=document.createElement('label');
+ box.type=type;box.name=parent;box.checked=selected;
+ box.onchange=()=>{change(box.checked);update()};
+ line.className='choice';line.append(box,label);$(parent).append(line)
+}
+function render(){
+ const c=current(),r=ratings[c.id]??={grade:'',flags:[],note:''};
+ $('position').textContent='Item '+(index+1)+' / '+packet.cards.length;
+ $('region').textContent=[c.country,c.language,c.crop].join('  ·  ');
+ for(let k of ['question','text','kind'])$(k).textContent=c[k];
+ for(let k of ['grades','checks','sources'])$(k).replaceChildren();
+ $('prompt').textContent=c.kind==='source'?'How relevant is this source?':'How would you rate this response?';
+ packet.options[c.kind].forEach((v,i)=>choice('grades','radio',captions[c.kind][i],v===r.grade,()=>r.grade=v));
+ if(c.kind==='answer'){
+ $('checks').textContent='Additional concerns · select all that apply';
+ packet.flags.forEach((v,i)=>choice('checks','checkbox',warnings[i],r.flags.includes(v),on=>r.flags=on?[...r.flags,v]:r.flags.filter(x=>x!==v)));
+ for(const [key,value] of Object.entries(c.evidence)){
+ const p=document.createElement('p');p.textContent='['+key+'] '+value;$('sources').append(p)}
+ }
+ $('note').value=r.note;$('note').oninput=()=>{r.note=$('note').value;update()};
+ $('back').disabled=index===0;$('next').textContent=index===packet.cards.length-1?'Find unrated':'Next item →';update()
+}
+$('person').oninput=update;
+$('next').onclick=()=>{let n=index+1;if(n===packet.cards.length)n=packet.cards.findIndex(c=>!complete(c));if(n<0){$('msg').textContent='All items rated. Enter your reviewer ID and export.';return}index=n;render();scrollTo(0,0)};
+$('back').onclick=()=>{index--;render();scrollTo(0,0)};
+function download(state){
+ const data={state,study:packet.study,slot:packet.slot,reviewer:$('person').value.trim(),ratings};
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+ a.download='review-'+packet.slot+'-'+state+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+$('draft').onclick=()=>download('draft');$('save').onclick=()=>download('final');
+$('resume').onclick=()=>$('file').click();
+$('file').onchange=async e=>{try{
+ const d=JSON.parse(await e.target.files[0].text());
+ if(d.study!==packet.study||d.slot!==packet.slot||d.state!=='draft'||typeof d.reviewer!=='string')throw Error();
+ for(const [id,r] of Object.entries(d.ratings)){
+ const c=packet.cards.find(c=>c.id===id);
+ if(!c||typeof r.note!=='string'||!Array.isArray(r.flags)||!['',...packet.options[c.kind]].includes(r.grade))throw Error()
+ }
+ ratings=d.ratings;$('person').value=d.reviewer;index=Math.max(0,packet.cards.findIndex(c=>!complete(c)));render();$('msg').textContent='Draft restored.'
+ }catch{$('msg').textContent='Choose a valid draft for this packet.'}e.target.value=''};
+render();
+</script></html>
