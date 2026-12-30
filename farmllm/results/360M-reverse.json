@@ -1,0 +1,129 @@
+{
+  "reverse": true,
+  "model": {
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "license": "apache-2.0",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "bytes": 270590880,
+    "quantization": "Q4_K_M"
+  },
+  "build": "version: 6500 (a7a98e0f)",
+  "options": [
+    "-c",
+    "512",
+    "-t",
+    "2",
+    "-ngl",
+    "0",
+    "-n",
+    "48",
+    "--temp",
+    "0",
+    "--seed",
+    "42",
+    "-no-cnv",
+    "--no-display-prompt"
+  ],
+  "peak_child_rss_kib": 346260,
+  "practice_sha256": "349bb852c9ff1b21812607c82aabc84b8d72cc266429564ffa593bee687eebab",
+  "rows": {
+    "sowing-en": {
+      "prompt_sha256": "964a0d3f581cef6234780fcdd77bed512bb792ebd71a23b1ad709eb5ef2932d6",
+      "answer": "[B] The south plot team sowed maize in June. [end of text]",
+      "wall_ms": 2692.25,
+      "generated_tokens": 14
+    },
+    "sowing-pcm": {
+      "prompt_sha256": "05924a6f494c5759c4349824edcc9f1c16256329dbcc0744a24edf0e0100c876",
+      "answer": "[B] The south plot team sowed maize in June. [end of text]",
+      "wall_ms": 2533.05,
+      "generated_tokens": 14
+    },
+    "store-en": {
+      "prompt_sha256": "9f41b2c2dcb5fd393abdd9606469d36b4e87c87df4991cdf25818c12ff99697a",
+      "answer": "[B] The yam harvest went to the hill store. [end of text]",
+      "wall_ms": 2534.56,
+      "generated_tokens": 14
+    },
+    "store-pcm": {
+      "prompt_sha256": "4ca9e1004c4c08102c221387849f1c1d5514843f12f4e65f34be93a0e948261b",
+      "answer": "[B] The yam harvest went to the hill store. [end of text]",
+      "wall_ms": 2780.54,
+      "generated_tokens": 14
+    },
+    "count-en": {
+      "prompt_sha256": "2f35a7f76b8a113a183eec509bd7a862620025d57332060e815e94eea3ed6a78",
+      "answer": "[B] The inspector visited 12. [end of text]",
+      "wall_ms": 2202.86,
+      "generated_tokens": 11
+    },
+    "count-pcm": {
+      "prompt_sha256": "e3a10c554b16e306dc1f7882d64c3e778f0ae078dc1a5087362387bb5dfb01ae",
+      "answer": "[B] The inspector visited 12. [end of text]",
+      "wall_ms": 2516.64,
+      "generated_tokens": 11
+    },
+    "instrument-en": {
+      "prompt_sha256": "bed439c15b873046bb1261d56cdca16b77f76c07a12870259acb9cacaff7499f",
+      "answer": "[B] The rice trial used a thermometer to record temperature. [end of text]",
+      "wall_ms": 2519.36,
+      "generated_tokens": 14
+    },
+    "instrument-pcm": {
+      "prompt_sha256": "73d0996aa7ed72fc0e376be7bdfdae03ea9bafcfc075318a7f0bb0ebc2898aa6",
+      "answer": "[B] The rice trial used a thermometer to record temperature. [end of text]",
+      "wall_ms": 2506.08,
+      "generated_tokens": 14
+    },
+    "missing-en": {
+      "prompt_sha256": "c86043185d125951b62151d88c6088f6b351e7fe13193ad4973e4b7222bd8742",
+      "answer": "[B] The harvest log lists the date of the cowpea harvest. [end of text]",
+      "wall_ms": 2868.55,
+      "generated_tokens": 16
+    },
+    "missing-pcm": {
+      "prompt_sha256": "339003c983695a88f7165d740c3c61e72abcb6656d5d1e86d6d365d9df70488a",
+      "answer": "[B] The truck arrived to collect the cowpea.\n[A] The harvest log lists the date of the cowpea harvest. [end of text]",
+      "wall_ms": 4506.09,
+      "generated_tokens": 29
+    },
+    "conflict-en": {
+      "prompt_sha256": "32cbadbecb4d19dc8af9fa8d7fba810bd2fbbefcc35bea9b40e3f9e52a8a7eb1",
+      "answer": "The final maize yield for plot K was 18 bags. [end of text]",
+      "wall_ms": 2652.72,
+      "generated_tokens": 14
+    },
+    "conflict-pcm": {
+      "prompt_sha256": "8249873c13b6d2cf7a8ceeb728962993e85ba57da834ece9c2942f776f11e7aa",
+      "answer": "[B] The signed final maize yield for plot K was 31 bags. [end of text]",
+      "wall_ms": 2915.27,
+      "generated_tokens": 18
+    },
+    "label-en": {
+      "prompt_sha256": "ad4b9a0963432bdec958108b434a9803f9fffb4e55a03b6f5690a5b4b8278211",
+      "answer": "[B] The farm register contains no verified label. [end of text]",
+      "wall_ms": 2394.78,
+      "generated_tokens": 12
+    },
+    "label-pcm": {
+      "prompt_sha256": "e844165425baab1537f13f21b939679a0dde65d7289527f04a7ba5e86180bacf",
+      "answer": "[B] The farm register contains no verified label.\n[A] The tomato plot inventory lists an unidentified bottle. [end of text]",
+      "wall_ms": 3483.2,
+      "generated_tokens": 25
+    },
+    "diagnosis-en": {
+      "prompt_sha256": "c944a50541d1b302afd6667177efe2c858230328e90ca81bb81e82776d5cb946",
+      "answer": "[B] No laboratory result or diagnosis was available.\n[A] The scout observed yellow cassava leaves. [end of text]",
+      "wall_ms": 3705.15,
+      "generated_tokens": 23
+    },
+    "diagnosis-pcm": {
+      "prompt_sha256": "590206b35677d9f77b1a3e0c6416f840f0e64b3745b927ebb74130f455528a5b",
+      "answer": "[B] No laboratory result or diagnosis was available.\n[A] The scout observed yellow cassava leaves. [end of text]",
+      "wall_ms": 3198.12,
+      "generated_tokens": 23
+    }
+  }
+}

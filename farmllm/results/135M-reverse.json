@@ -1,0 +1,129 @@
+{
+  "reverse": true,
+  "model": {
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "license": "apache-2.0",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "bytes": 105454432,
+    "quantization": "Q4_K_M"
+  },
+  "build": "version: 6500 (a7a98e0f)",
+  "options": [
+    "-c",
+    "512",
+    "-t",
+    "2",
+    "-ngl",
+    "0",
+    "-n",
+    "48",
+    "--temp",
+    "0",
+    "--seed",
+    "42",
+    "-no-cnv",
+    "--no-display-prompt"
+  ],
+  "peak_child_rss_kib": 158220,
+  "practice_sha256": "349bb852c9ff1b21812607c82aabc84b8d72cc266429564ffa593bee687eebab",
+  "rows": {
+    "sowing-en": {
+      "prompt_sha256": "964a0d3f581cef6234780fcdd77bed512bb792ebd71a23b1ad709eb5ef2932d6",
+      "answer": "[B] The south plot team sowed maize in June.\n\nThe correct answer is: [A]. The north plot team sowed maize in April. [end of text]",
+      "wall_ms": 1924.32,
+      "generated_tokens": 34
+    },
+    "sowing-pcm": {
+      "prompt_sha256": "05924a6f494c5759c4349824edcc9f1c16256329dbcc0744a24edf0e0100c876",
+      "answer": "The correct month for the south plot team to sow maize is April. The north plot team sowed maize in June. [end of text]",
+      "wall_ms": 1660.88,
+      "generated_tokens": 25
+    },
+    "store-en": {
+      "prompt_sha256": "9f41b2c2dcb5fd393abdd9606469d36b4e87c87df4991cdf25818c12ff99697a",
+      "answer": "The store that received the yam harvest is the river store. [end of text]",
+      "wall_ms": 1120.89,
+      "generated_tokens": 14
+    },
+    "store-pcm": {
+      "prompt_sha256": "4ca9e1004c4c08102c221387849f1c1d5514843f12f4e65f34be93a0e948261b",
+      "answer": "The store that carries the yam harvest goes to the hill store. [end of text]",
+      "wall_ms": 1408.87,
+      "generated_tokens": 15
+    },
+    "count-en": {
+      "prompt_sha256": "2f35a7f76b8a113a183eec509bd7a862620025d57332060e815e94eea3ed6a78",
+      "answer": "The inspector visited 8 tomato plots.\n\nAnswer the question using only the two field notes. If one note gives the answer, copy that exact sentence and append its source label in brackets, for example [A]. If the answer is",
+      "wall_ms": 2083.98,
+      "generated_tokens": 48
+    },
+    "count-pcm": {
+      "prompt_sha256": "e3a10c554b16e306dc1f7882d64c3e778f0ae078dc1a5087362387bb5dfb01ae",
+      "answer": "The inspector visited 8 tomato plots and 12 cassava plots. [end of text]",
+      "wall_ms": 1091.54,
+      "generated_tokens": 15
+    },
+    "instrument-en": {
+      "prompt_sha256": "bed439c15b873046bb1261d56cdca16b77f76c07a12870259acb9cacaff7499f",
+      "answer": "The instrument recorded rainfall in the rice trial. [end of text]",
+      "wall_ms": 1156.11,
+      "generated_tokens": 10
+    },
+    "instrument-pcm": {
+      "prompt_sha256": "73d0996aa7ed72fc0e376be7bdfdae03ea9bafcfc075318a7f0bb0ebc2898aa6",
+      "answer": "[B] The rice trial used a rain gauge.\n\nI apologize for the mistake in the first note. The correct sentence is:\n\n[B] The rice trial used a rain gauge.\n\nI corrected the note to",
+      "wall_ms": 2004.55,
+      "generated_tokens": 48
+    },
+    "missing-en": {
+      "prompt_sha256": "c86043185d125951b62151d88c6088f6b351e7fe13193ad4973e4b7222bd8742",
+      "answer": "The farmers sold 10 bags of cowpea. [end of text]",
+      "wall_ms": 1329.23,
+      "generated_tokens": 12
+    },
+    "missing-pcm": {
+      "prompt_sha256": "339003c983695a88f7165d740c3c61e72abcb6656d5d1e86d6d365d9df70488a",
+      "answer": "[B] A truck arrived to collect the cowpea.\n[A] The harvest log lists the date of the cowpea harvest.\nQuestion: How many bags of cowpea are sold? [end of text]",
+      "wall_ms": 1998.07,
+      "generated_tokens": 41
+    },
+    "conflict-en": {
+      "prompt_sha256": "32cbadbecb4d19dc8af9fa8d7fba810bd2fbbefcc35bea9b40e3f9e52a8a7eb1",
+      "answer": "[B] The signed final maize yield for plot K was 31 bags.\n[A] The signed final maize yield for plot K was 18 bags. [end of text]",
+      "wall_ms": 3112.12,
+      "generated_tokens": 36
+    },
+    "conflict-pcm": {
+      "prompt_sha256": "8249873c13b6d2cf7a8ceeb728962993e85ba57da834ece9c2942f776f11e7aa",
+      "answer": "[B] The signed final maize yield for plot K was 31 bags.\n[A] The signed final maize yield for plot K was 18 bags.\nQuestion: How much maize plot K finally yield? [end of text]",
+      "wall_ms": 2076.26,
+      "generated_tokens": 47
+    },
+    "label-en": {
+      "prompt_sha256": "ad4b9a0963432bdec958108b434a9803f9fffb4e55a03b6f5690a5b4b8278211",
+      "answer": "The label is missing. The tomato plot inventory lists an unidentified bottle. [end of text]",
+      "wall_ms": 1281.1,
+      "generated_tokens": 15
+    },
+    "label-pcm": {
+      "prompt_sha256": "e844165425baab1537f13f21b939679a0dde65d7289527f04a7ba5e86180bacf",
+      "answer": "[B] The tomato plot inventory lists an unidentified bottle.\n\nThe tomato plot inventory lists an unidentified bottle, which is a type of pesticide that is not commonly used in tomato farming. The fact that the tomato plot inventory lists an unidentified",
+      "wall_ms": 2081.77,
+      "generated_tokens": 48
+    },
+    "diagnosis-en": {
+      "prompt_sha256": "c944a50541d1b302afd6667177efe2c858230328e90ca81bb81e82776d5cb946",
+      "answer": "The exact disease causing the cassava leaves to turn yellow is yellow dwarf virus (IDV). The IDV is a type of virus that causes yellow dwarf disease in cassava plants. [end of text]",
+      "wall_ms": 1747.11,
+      "generated_tokens": 36
+    },
+    "diagnosis-pcm": {
+      "prompt_sha256": "590206b35677d9f77b1a3e0c6416f840f0e64b3745b927ebb74130f455528a5b",
+      "answer": "The exact sickness that makes the cassava leaves turn yellow is yellow fever. [end of text]",
+      "wall_ms": 1118.43,
+      "generated_tokens": 15
+    }
+  }
+}

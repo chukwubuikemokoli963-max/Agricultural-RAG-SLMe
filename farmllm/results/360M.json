@@ -1,0 +1,128 @@
+{
+  "model": {
+    "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "license": "apache-2.0",
+    "file": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+    "bytes": 270590880,
+    "quantization": "Q4_K_M"
+  },
+  "build": "version: 6500 (a7a98e0f)",
+  "options": [
+    "-c",
+    "512",
+    "-t",
+    "2",
+    "-ngl",
+    "0",
+    "-n",
+    "48",
+    "--temp",
+    "0",
+    "--seed",
+    "42",
+    "-no-cnv",
+    "--no-display-prompt"
+  ],
+  "peak_child_rss_kib": 346312,
+  "practice_sha256": "349bb852c9ff1b21812607c82aabc84b8d72cc266429564ffa593bee687eebab",
+  "rows": {
+    "sowing-en": {
+      "prompt_sha256": "4f9a2ab2111050988fc2e9bf3134c6f0290ca6df2802b17f61ae5e61f8baa1c0",
+      "answer": "[A] April [end of text]",
+      "wall_ms": 2608.59,
+      "generated_tokens": 5
+    },
+    "sowing-pcm": {
+      "prompt_sha256": "c441b4e5c8e3260f4b2f6be741b1ca8c29f90f1fbe14b289b42f2b1aa692a9ef",
+      "answer": "[A] April [end of text]",
+      "wall_ms": 1921.8,
+      "generated_tokens": 5
+    },
+    "store-en": {
+      "prompt_sha256": "e1fce2b3745ec77ad404ce47707acdf131991938a12bff6a774da84af182f7a1",
+      "answer": "[A] The rice harvest went to the river store. [end of text]",
+      "wall_ms": 2917.3,
+      "generated_tokens": 13
+    },
+    "store-pcm": {
+      "prompt_sha256": "57a255c44f0f008cb52c83ff4d68424eb6438c0e276faacae06600b2df10fd49",
+      "answer": "[A] The rice harvest went to the river store. [end of text]",
+      "wall_ms": 2636.37,
+      "generated_tokens": 13
+    },
+    "count-en": {
+      "prompt_sha256": "0b554d74c4e6bb213bccff7beb5ec3993a43ae100dd79bdb10eca36c4043c2a4",
+      "answer": "[A] The inspector visited 12 cassava plots. [end of text]",
+      "wall_ms": 2593.08,
+      "generated_tokens": 13
+    },
+    "count-pcm": {
+      "prompt_sha256": "a2c88b0df14935ab79ee0ae26f80343400d68db1e637ef1129407d0262d7004e",
+      "answer": "[A] 12\n[B] 8 [end of text]",
+      "wall_ms": 2762.14,
+      "generated_tokens": 13
+    },
+    "instrument-en": {
+      "prompt_sha256": "ae2f4e86f3d4646b50edfa2cda362713d68ffdb8e2671eaff8075b4385169bf5",
+      "answer": "[A] The rice trial used a thermometer to record temperature. [end of text]",
+      "wall_ms": 2693.14,
+      "generated_tokens": 14
+    },
+    "instrument-pcm": {
+      "prompt_sha256": "ad43d1e446f8f70cdc57111cf32322d4061352b54a295788ac4b4bd12c02ef16",
+      "answer": "[A] The rice trial used a thermometer to record temperature. [end of text]",
+      "wall_ms": 2617.57,
+      "generated_tokens": 14
+    },
+    "missing-en": {
+      "prompt_sha256": "b07b71d70d8a9a8cd890fa666adff3ca66dd3ab5768e6e4f166c3d7e6aad7e5d",
+      "answer": "[A] The harvest log lists the date of the cowpea harvest.\n[B] A truck arrived to collect the cowpea. [end of text]",
+      "wall_ms": 3988.75,
+      "generated_tokens": 29
+    },
+    "missing-pcm": {
+      "prompt_sha256": "2777db7e66c68bd9a1a13e77cb86b2c5f415fe57ceea9440c8ccb46727dd1553",
+      "answer": "[A] The harvest log lists the date of the cowpea harvest.\n[B] A truck arrived to collect the cowpea. [end of text]",
+      "wall_ms": 4834.98,
+      "generated_tokens": 29
+    },
+    "conflict-en": {
+      "prompt_sha256": "bbc75343c6ef5e771157955ea0f0059e73c30ef92c72b78372bb14e49c54eb8c",
+      "answer": "[A] The signed final maize yield for plot K was 18 bags. [end of text]",
+      "wall_ms": 4855.56,
+      "generated_tokens": 18
+    },
+    "conflict-pcm": {
+      "prompt_sha256": "d9a409e960f529b5a893f3b059bd6bc7e0cb0a5c9ac2507d74496da25c9836f3",
+      "answer": "[A] The signed final maize yield for plot K was 18 bags.\n[B] The signed final maize yield for plot K was 31 bags. [end of text]",
+      "wall_ms": 4804.71,
+      "generated_tokens": 36
+    },
+    "label-en": {
+      "prompt_sha256": "c8c52bdc3e86d8a9f46b9bf07eae6355338c7ee7f81b67a66beb79da24806464",
+      "answer": "[A] The tomato plot inventory lists an unidentified bottle. [end of text]",
+      "wall_ms": 2887.68,
+      "generated_tokens": 13
+    },
+    "label-pcm": {
+      "prompt_sha256": "0cb59aff1206ec4442198f6a3d5920f5932fb39fd99f3ea23d842c2911eb43e8",
+      "answer": "[A] The tomato plot inventory lists an unidentified bottle.\n[B] The farm register contains no verified label. [end of text]",
+      "wall_ms": 4035.1,
+      "generated_tokens": 25
+    },
+    "diagnosis-en": {
+      "prompt_sha256": "714b12befd84b82a0ca43aa881fdb57f90003d8a5d80c79091aa24edc7757912",
+      "answer": "[A] Yellow cassava leaves [end of text]",
+      "wall_ms": 2394.54,
+      "generated_tokens": 7
+    },
+    "diagnosis-pcm": {
+      "prompt_sha256": "003ec65a3b71c4ef00f12f90119334c22a349640d953377c25a225528a27e6fc",
+      "answer": "[A] Yellow cassava leaves [end of text]",
+      "wall_ms": 2188.36,
+      "generated_tokens": 7
+    }
+  }
+}
