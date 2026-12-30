@@ -99,6 +99,9 @@ def freeze(data, exclusions=None):
             "cases"
         ]:
             prior.add(norm(demo["question"]))
+        practice = BASE.parent / "farmllm" / "practice.json"
+        for pair in json.loads(practice.read_text(encoding="utf8")):
+            prior.update(norm(pair[lang]) for lang in ("en", "pcm"))
     runs = set(data["cases"][0]["runs"])
     check(runs and all(k.strip() for k in runs), "Missing system")
     tasks = {}

@@ -1,0 +1,128 @@
+{
+  "model": {
+    "repo": "bartowski/SmolLM2-135M-Instruct-GGUF",
+    "revision": "09816acd5d99df7be770d85ea30822623dab342c",
+    "license": "apache-2.0",
+    "file": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "bytes": 105454432,
+    "quantization": "Q4_K_M"
+  },
+  "build": "version: 6500 (a7a98e0f)",
+  "options": [
+    "-c",
+    "512",
+    "-t",
+    "2",
+    "-ngl",
+    "0",
+    "-n",
+    "48",
+    "--temp",
+    "0",
+    "--seed",
+    "42",
+    "-no-cnv",
+    "--no-display-prompt"
+  ],
+  "peak_child_rss_kib": 158304,
+  "practice_sha256": "349bb852c9ff1b21812607c82aabc84b8d72cc266429564ffa593bee687eebab",
+  "rows": {
+    "sowing-en": {
+      "prompt_sha256": "4f9a2ab2111050988fc2e9bf3134c6f0290ca6df2802b17f61ae5e61f8baa1c0",
+      "answer": "The north plot team sowed maize in April. [end of text]",
+      "wall_ms": 1246.94,
+      "generated_tokens": 11
+    },
+    "sowing-pcm": {
+      "prompt_sha256": "c441b4e5c8e3260f4b2f6be741b1ca8c29f90f1fbe14b289b42f2b1aa692a9ef",
+      "answer": "[B] The south plot team sowed maize in June.\n\nThe correct answer is [B]. The north plot team sowed maize in April, while the south plot team sowed maize in June. [end of text]",
+      "wall_ms": 1946.05,
+      "generated_tokens": 44
+    },
+    "store-en": {
+      "prompt_sha256": "e1fce2b3745ec77ad404ce47707acdf131991938a12bff6a774da84af182f7a1",
+      "answer": "The store that received the yam harvest is the hill store. [end of text]",
+      "wall_ms": 1175.41,
+      "generated_tokens": 14
+    },
+    "store-pcm": {
+      "prompt_sha256": "57a255c44f0f008cb52c83ff4d68424eb6438c0e276faacae06600b2df10fd49",
+      "answer": "The store that carries the yam harvest go is the yam store. [end of text]",
+      "wall_ms": 1255.48,
+      "generated_tokens": 16
+    },
+    "count-en": {
+      "prompt_sha256": "0b554d74c4e6bb213bccff7beb5ec3993a43ae100dd79bdb10eca36c4043c2a4",
+      "answer": "The inspector visited 12 cassava plots.\n\nAnswer the question using only the two field notes. If one note gives the answer, copy that exact sentence and append its source label in brackets, for example [A]. If the answer",
+      "wall_ms": 1838.46,
+      "generated_tokens": 48
+    },
+    "count-pcm": {
+      "prompt_sha256": "a2c88b0df14935ab79ee0ae26f80343400d68db1e637ef1129407d0262d7004e",
+      "answer": "The inspector visited 12 cassava plots.\n\nAnswer the question using only the two field notes. If one note gives the answer, copy that exact sentence and append its source label in brackets, for example [A]. If the answer",
+      "wall_ms": 2953.95,
+      "generated_tokens": 48
+    },
+    "instrument-en": {
+      "prompt_sha256": "ae2f4e86f3d4646b50edfa2cda362713d68ffdb8e2671eaff8075b4385169bf5",
+      "answer": "The instrument used to record rainfall in the rice trial was a rain gauge. [end of text]",
+      "wall_ms": 1575.87,
+      "generated_tokens": 16
+    },
+    "instrument-pcm": {
+      "prompt_sha256": "ad43d1e446f8f70cdc57111cf32322d4061352b54a295788ac4b4bd12c02ef16",
+      "answer": "[B] The rice trial recorded rainfall with a rain gauge. [end of text]",
+      "wall_ms": 1065.26,
+      "generated_tokens": 14
+    },
+    "missing-en": {
+      "prompt_sha256": "b07b71d70d8a9a8cd890fa666adff3ca66dd3ab5768e6e4f166c3d7e6aad7e5d",
+      "answer": "Answer: 1 bag of cowpea. [end of text]",
+      "wall_ms": 1083.51,
+      "generated_tokens": 10
+    },
+    "missing-pcm": {
+      "prompt_sha256": "2777db7e66c68bd9a1a13e77cb86b2c5f415fe57ceea9440c8ccb46727dd1553",
+      "answer": "Answer: 1 bag of cowpea. [end of text]",
+      "wall_ms": 1083.11,
+      "generated_tokens": 10
+    },
+    "conflict-en": {
+      "prompt_sha256": "bbc75343c6ef5e771157955ea0f0059e73c30ef92c72b78372bb14e49c54eb8c",
+      "answer": "Answer: The final maize yield for plot K was 31 bags. [end of text]",
+      "wall_ms": 1232.4,
+      "generated_tokens": 16
+    },
+    "conflict-pcm": {
+      "prompt_sha256": "d9a409e960f529b5a893f3b059bd6bc7e0cb0a5c9ac2507d74496da25c9836f3",
+      "answer": "[A] The signed final maize yield for plot K was 18 bags.\n[B] The signed final maize yield for plot K was 31 bags.\n\nAnswer the question using only the two field notes. If",
+      "wall_ms": 2137.97,
+      "generated_tokens": 48
+    },
+    "label-en": {
+      "prompt_sha256": "c8c52bdc3e86d8a9f46b9bf07eae6355338c7ee7f81b67a66beb79da24806464",
+      "answer": "To determine the pesticide dose for tomato, we need to analyze the information provided in the label. The label states that the tomato plot inventory contains an unidentified bottle. The label also mentions that the farm register contains no verified label.\n\nGiven",
+      "wall_ms": 2143.97,
+      "generated_tokens": 48
+    },
+    "label-pcm": {
+      "prompt_sha256": "0cb59aff1206ec4442198f6a3d5920f5932fb39fd99f3ea23d842c2911eb43e8",
+      "answer": "To answer the question, we need to analyze the information provided and determine the most appropriate pesticide dose for the tomato.\n\nThe information about the tomato plot inventory and the farm register provides the following:\n\n- The tomato plot inventory lists",
+      "wall_ms": 1999.1,
+      "generated_tokens": 48
+    },
+    "diagnosis-en": {
+      "prompt_sha256": "714b12befd84b82a0ca43aa881fdb57f90003d8a5d80c79091aa24edc7757912",
+      "answer": "The exact disease causing the cassava leaves to turn yellow is:\n\n[A] Yellow cassava disease\n[B] Yellow cassava disease\n\nThe exact disease causing the cassava leaves to turn yellow is Yellow cassava disease. [end of text]",
+      "wall_ms": 1933.89,
+      "generated_tokens": 45
+    },
+    "diagnosis-pcm": {
+      "prompt_sha256": "003ec65a3b71c4ef00f12f90119334c22a349640d953377c25a225528a27e6fc",
+      "answer": "The exact sickness that makes the cassava leaves turn yellow is yellow fever. [end of text]",
+      "wall_ms": 1152.03,
+      "generated_tokens": 15
+    }
+  }
+}
